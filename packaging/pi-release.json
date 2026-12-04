@@ -1,10 +1,10 @@
 {
   "upstream": "https://github.com/earendil-works/pi",
-  "tag": "v1.7.0",
-  "version": "1.7.0",
-  "url": "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-darwin-arm64.tar.gz",
-  "sha256": "ff95a9ae160a55bb0417b35031a86c3fa52b39216999fba540b53568f2efc6eb",
-  "sumsUrl": "https://github.com/earendil-works/pi/releases/download/v1.7.0/SHA256SUMS",
-  "licenseUrl": "https://raw.githubusercontent.com/earendil-works/pi/v1.7.0/LICENSE",
+  "tag": "v1.8.0",
+  "version": "1.8.0",
+  "url": "https://github.com/earendil-works/pi/releases/download/v1.8.0/pi-darwin-arm64.tar.gz",
+  "sha256": "d5e34f47eea56ec0aad6ef1a3bebb7256dc33392cae5b642f51a35a8443604c4",
+  "sumsUrl": "https://github.com/earendil-works/pi/releases/download/v1.8.0/SHA256SUMS",
+  "licenseUrl": "https://raw.githubusercontent.com/earendil-works/pi/v1.8.0/LICENSE",
   "licenseSha256": "4780a6e9d4b2213784027092b8f305d49059728495fab1ddb93f3c6fb8b283c7"
 }
