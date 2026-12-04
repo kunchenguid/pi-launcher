@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.25](https://github.com/kunchenguid/pi-launcher/compare/v1.2.24...v1.2.25) (2026-12-04)
+
+
+### Bug Fixes
+
+* bundle Pi 1.8.0 ([bd33f54](https://github.com/kunchenguid/pi-launcher/commit/bd33f547f0a30cd3d1d1f7f867f7833aca57179a))
+
 ## [1.2.24](https://github.com/kunchenguid/pi-launcher/compare/v1.2.23...v1.2.24) (2026-11-28)
 
 
