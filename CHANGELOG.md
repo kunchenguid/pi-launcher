@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.27](https://github.com/kunchenguid/pi-launcher/compare/v1.2.26...v1.2.27) (2026-12-12)
+
+
+### Bug Fixes
+
+* bundle Pi 1.10.0 ([56b18db](https://github.com/kunchenguid/pi-launcher/commit/56b18db5cd3c995bd93441165a4e6d0831a19743))
+
 ## [1.2.26](https://github.com/kunchenguid/pi-launcher/compare/v1.2.25...v1.2.26) (2026-12-11)
 
 
